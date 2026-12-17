@@ -204,7 +204,7 @@ Chandragiri-13, Kathmandu, Nepal
 ## 12. Repository
 
 **GitHub Repository:**  
-https://github.com/rabindrafomgeology/Nepal-GIS-Data-
+https://github.com/rabindrafromgeology/Nepal-GIS-Data-
 
 This repository aims to serve as a resource for organizing, maintaining, and sharing geospatial datasets related to Nepal.
 
